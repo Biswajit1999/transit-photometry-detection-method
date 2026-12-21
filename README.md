@@ -7,11 +7,7 @@
 
 
 
-<p align="center">
-  <img src="images/hero.png" alt="Artist's concept of an exoplanet transiting its star" width="360">
-</p>
-
-<p align="center"><em>AI-generated artist's concept — not a real photograph. The quantitative figure below is generated from the explicitly declared synthetic injection.</em></p>
+**Analysis figure:** [Synthetic injection–recovery diagnostic](figures/transit_bls_recovery.png).
 
 How the majority of known exoplanets have been found: watching a star's
 brightness for the tiny, periodic dip caused by a planet passing in
