@@ -23,6 +23,12 @@ by injecting a known signal and recovering it.
 
 Related, from the same author: [ExoIntel-Prime / exolight-transit-lab](https://biswajit1999.github.io/exolight-transit-lab/), an earlier transit-photometry lab covering related light-curve analysis.
 
+## Research interpretation and skills demonstrated
+
+The benchmark tests blind period, phase and duration recovery under a controlled injection. Of 2,880 scheduled cadences, 2,691 remain (93.44% duty cycle). The depth deficit is 26.8 ppm; the duration is overestimated by 0.33 h. Recovering the period does not guarantee unbiased shape parameters. The zero exceedances in 100 white-noise trials imply a plus-one estimate of 1/101, not zero false-alarm probability.
+
+**Skills demonstrated:** BLS search, cadence masking, transit geometry, injection recovery and empirical null calibration.
+
 ## Research evidence and downloads
 
 [Open the evidence browser](https://biswajit1999.github.io/transit-photometry-detection-method/evidence.html) for 3 selected files, including [`summary_statistics.csv`](figures/summary_statistics.csv). Each file has a download link and SHA-256 digest.
